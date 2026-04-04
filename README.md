@@ -24,8 +24,8 @@
  
 | # | Name |
 |---|---|
-| 1 | Chelikani Harshal |
-| 2 | Satbir Singh |
+| 1 | Satbir Singh |
+| 2 | Chelikani Harshal |
 | 3 | Arun Kumar |
 | 4 | N. Akhila |
 | 5 | G. Srilakshmi |
@@ -51,27 +51,6 @@
 | 📐 DAX (Data Analysis Expressions) | Business metric calculations & KPI measures |
 | 💡 M Language | Custom column formulas within Power Query |
 | 📁 Microsoft Excel (.xlsx) | Source data format — `hotel_booking_main.xlsx` |
- 
----
- 
-## 📂 Repository Structure
- 
-```
-📦 HotelRevAI
- ┣ 📂 Dataset
- ┃ ┗ 📄 hotel_booking_main.xlsx
- ┣ 📂 Milestone 1
- ┃ ┗ 📄 Harshal Milestone 1 Report.docx
- ┣ 📂 Milestone 2
- ┃ ┗ 📄 Milestone 2 report.docx
- ┣ 📂 Milestone 3
- ┃ ┗ 📄 Harshal Milestone 3 report.docx
- ┣ 📂 Milestone 4
- ┃ ┗ 📄 Harshal Milestone 4 report.docx
- ┣ 📊 HotelRev-Ai Dashboards.pbix
- ┣ 📑 HotelRev-Ai_Final_Presentation.pptx
- ┗ 📝 Internship_Completion_Report.docx
-```
  
 ---
  
